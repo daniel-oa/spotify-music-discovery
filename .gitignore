@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 archive/
 __pycache__/
 *.pyc
@@ -5,3 +6,19 @@ __pycache__/
 .venv/
 venv/
 .env
+=======
+# Dataset
+archive/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.venv/
+venv/
+.env
+>>>>>>> 565ec8c39b6a25df51baa655ba7ded2f56df3f38
