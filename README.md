@@ -39,7 +39,31 @@ For this project, I selected 12 numerical audio features:
 
 The `track_genre` column was excluded from model training and retained for interpreting the resulting clusters.
 
-The dataset is not included in this repository. To run the notebook, download the dataset from Kaggle, extract it, and place the resulting `archive` folder in the project directory.
+### Dataset Setup
+
+The dataset is not included in this repository. To run the notebook:
+
+1. Download the dataset from [Kaggle](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset).
+2. Extract the downloaded files.
+3. Create an `archive` folder in the repository's root directory.
+4. Place `dataset.csv` inside the `archive` folder.
+
+The expected file structure is:
+
+```text
+spotify-music-discovery/
+│
+├── archive/
+│   └── dataset.csv
+│
+├── spotify_music_discovery.ipynb
+├── README.md
+└── .gitignore
+```
+
+The notebook loads the dataset using the following relative path:
+
+`archive/dataset.csv`
 
 ## Methodology
 
@@ -94,7 +118,6 @@ Overall, the results suggest that similarities in Spotify audio features do not 
 - Pandas
 - NumPy
 - Matplotlib
-- Seaborn
 - Scikit-learn
 
 ## How to Run
@@ -117,25 +140,13 @@ Overall, the results suggest that similarities in Spotify audio features do not 
    pip install pandas numpy matplotlib scikit-learn jupyter
    ```
 
-4. Download the dataset from [Kaggle](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset).
+4. Download the dataset from [Kaggle](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset) and follow the Dataset Setup instructions above.
 
-5. Extract the downloaded files into an `archive` folder in the project directory.
-
-6. Launch Jupyter Notebook:
+5. Launch Jupyter Notebook:
 
    ```bash
    jupyter notebook
    ```
 
-7. Open `spotify_music_discovery.ipynb` and run the notebook cells.
+6. Open `spotify_music_discovery.ipynb` and run the notebook cells.
 
-## Project Structure
-
-```text
-spotify-music-discovery/
-│
-├── spotify_music_discovery.ipynb
-├── README.md
-├── .gitignore
-└── archive/                 # Download separately from Kaggle
-```
