@@ -139,10 +139,3 @@ spotify-music-discovery/
 ├── .gitignore
 └── archive/                 # Download separately from Kaggle
 ```
-
-## Author
-
-**Daniel-Adedamola Onabanjo**
-
-- [GitHub](https://github.com/daniel-oa)
-- [LinkedIn](https://www.linkedin.com/in/daniel-onabanjo/)
