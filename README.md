@@ -114,7 +114,7 @@ Overall, the results suggest that similarities in Spotify audio features do not 
 3. Install the required libraries:
 
    ```bash
-   pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+   pip install pandas numpy matplotlib scikit-learn jupyter
    ```
 
 4. Download the dataset from [Kaggle](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset).
